@@ -1,0 +1,17 @@
+# Clases compiladas
+out/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+build/
+dist/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
