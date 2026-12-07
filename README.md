@@ -18,6 +18,11 @@ rachas secas, y sugiere cuándo regar o sembrar.
 datos/clima_chiapas_nasa_power.csv     CSV que carga la app (datos NASA unidos)
 datos/nasa_power_original/             CSV originales tal como los entrega la NASA
 herramientas/descargar_nasa_power.py   Script que descarga y une los datos
+herramientas/generar_capturas.py       Corre el programa y genera las capturas de evidencia
+herramientas/generar_reporte.js        Genera el reporte en Word (npm install docx)
+herramientas/exportar_pdf.ps1          Actualiza el índice y exporta el Word a PDF con MS Word
+docs/Reporte_Proyecto_Final_CalorCampo.docx / .pdf   Reporte del proyecto
+docs/capturas/                         Capturas de la ejecución usadas en el reporte
 src/calorcampo/
   Main.java                            Menú principal
   modelo/        RegistroClima, Alerta, ReporteAgricultor, RiesgoMunicipio

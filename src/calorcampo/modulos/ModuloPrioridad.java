@@ -113,7 +113,8 @@ public class ModuloPrioridad {
         // Se copia la cola para no perder los datos: poll() siempre saca el de mayor riesgo
         PriorityQueue<RiesgoMunicipio> copia = new PriorityQueue<>(cola);
         Consola.subtitulo("Ranking de riesgo al " + fechaCalculo + " (orden de salida de la cola)");
-        System.out.printf("%3s  %-26s %-20s %-5s %6s  %-5s%n", "#", "Municipio", "Región", "Cult.", "Índice", "Nivel");
+        System.out.printf("%3s  %-26s %-5s %6s  %-5s  %5s  %5s  %s%n", "#", "Municipio", "Cult.", "Índice", "Nivel",
+                "Secos", "Calor", "Lluvia 14d / normal");
         int i = 0;
         while (!copia.isEmpty()) {
             System.out.printf("%3d  %s%n", ++i, copia.poll());

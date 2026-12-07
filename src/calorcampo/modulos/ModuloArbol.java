@@ -168,9 +168,13 @@ public class ModuloArbol {
         Consola.subtitulo("Árbol BST de regiones (raíz a la izquierda, mayores arriba)");
         System.out.print(regiones.dibujar());
         System.out.println("\nPre-Order (raíz, izquierda, derecha):");
-        StringBuilder sb = new StringBuilder();
-        regiones.preOrder((clave, region, nivel) -> sb.append(clave).append(" -> "));
-        System.out.println(sb.substring(0, sb.length() - 4));
+        final int[] contador = {0};
+        regiones.preOrder((clave, region, nivel) -> {
+            contador[0]++;
+            System.out.print((contador[0] % 4 == 1 ? "  " : " -> ") + clave);
+            if (contador[0] % 4 == 0) System.out.println();
+        });
+        System.out.println();
         System.out.printf("%nNodos: %d | Altura: %d (un BST perfectamente balanceado tendría altura %d)%n",
                 regiones.tamanio(), regiones.altura(),
                 (int) Math.ceil(Math.log(regiones.tamanio() + 1) / Math.log(2)));

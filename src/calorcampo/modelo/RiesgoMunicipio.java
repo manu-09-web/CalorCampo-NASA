@@ -50,7 +50,7 @@ public class RiesgoMunicipio {
 
     @Override
     public String toString() {
-        return String.format("%-26s %-20s %-5s %6.1f  %-5s  secos:%2d  calor:%2d  lluvia14: %6.1f mm (normal %5.1f)",
-                municipio, region, cultivo, indice, nivel(), diasSecos, diasCalurosos, lluvia14, lluviaNormal14);
+        return String.format("%-26s %-5s %6.1f  %-5s  %5d  %5d  %6.1f / %5.1f mm",
+                municipio, cultivo, indice, nivel(), diasSecos, diasCalurosos, lluvia14, lluviaNormal14);
     }
 }

@@ -64,17 +64,17 @@ public class ModuloPila {
                 if (rachaSeca > 0 && rachaSeca % 10 == 0) {
                     String nivel = rachaSeca >= 30 ? "ALTO" : (rachaSeca >= 20 ? "MEDIO" : "BAJO");
                     temporales.add(new Alerta(r.getFecha(), m, "RACHA SECA", nivel,
-                            rachaSeca + " días seguidos sin lluvia. Considerar riego."));
+                            rachaSeca + " días seguidos sin lluvia"));
                 }
                 if (rachaCalor == 3 || (rachaCalor > 3 && rachaCalor % 5 == 0)) {
                     String nivel = rachaCalor >= 5 ? "ALTO" : "MEDIO";
                     temporales.add(new Alerta(r.getFecha(), m, "OLA DE CALOR", nivel,
-                            String.format("%d días con TMax >= %.1f °C (hoy %.1f °C). Regar temprano o al atardecer.",
+                            String.format("%d días con TMax >= %.1f °C (hoy %.1f °C)",
                                     rachaCalor, bd.getUmbralCalor(m), r.getTempMax())));
                 }
                 if (r.getPrecipitacion() >= 50) {
                     temporales.add(new Alerta(r.getFecha(), m, "LLUVIA INTENSA", "MEDIO",
-                            String.format("%.1f mm en un día. Revisar drenaje y erosión.", r.getPrecipitacion())));
+                            String.format("%.1f mm en un día", r.getPrecipitacion())));
                 }
             }
         }

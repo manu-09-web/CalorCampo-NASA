@@ -26,10 +26,18 @@ public final class Consola {
         System.out.println("--- " + texto + " ---");
     }
 
+    /**
+     * Con -Dcalorcampo.eco=true se repite en pantalla lo que se lee del teclado.
+     * Sirve para que una ejecucion con la entrada redirigida desde un archivo muestre lo tecleado.
+     */
+    private static final boolean ECO = Boolean.getBoolean("calorcampo.eco");
+
     public static String leerTexto(String mensaje) {
         System.out.print(mensaje);
         if (!ENTRADA.hasNextLine()) System.exit(0);
-        return ENTRADA.nextLine().trim();
+        String linea = ENTRADA.nextLine().trim();
+        if (ECO) System.out.println(linea);
+        return linea;
     }
 
     public static int leerEntero(String mensaje, int min, int max) {

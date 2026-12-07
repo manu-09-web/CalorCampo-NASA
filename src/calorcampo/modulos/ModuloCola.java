@@ -122,7 +122,8 @@ public class ModuloCola {
             System.out.println("No hay reportes en espera.");
             return;
         }
-        System.out.println("\nAtendiendo (primero en llegar): " + rep);
+        System.out.println("\nAtendiendo (primero en llegar):");
+        System.out.println("  " + rep);
         ArrayList<RegistroClima> datos = bd.registrosDe(rep.getMunicipio());
         int i = Busqueda.binariaUltimoHasta(datos, bd.getFechaFin());
         double lluvia7 = 0, t7 = 0;

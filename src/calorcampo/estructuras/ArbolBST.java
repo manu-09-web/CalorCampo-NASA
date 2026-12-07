@@ -133,8 +133,8 @@ public class ArbolBST<V> {
 
     private void dibujar(Nodo<V> nodo, String sangria, StringBuilder sb) {
         if (nodo == null) return;
-        dibujar(nodo.derecho, sangria + "            ", sb);
+        dibujar(nodo.derecho, sangria + "      ", sb);
         sb.append(sangria).append("|-- ").append(nodo.clave).append('\n');
-        dibujar(nodo.izquierdo, sangria + "            ", sb);
+        dibujar(nodo.izquierdo, sangria + "      ", sb);
     }
 }

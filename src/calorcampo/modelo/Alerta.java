@@ -27,6 +27,6 @@ public class Alerta {
 
     @Override
     public String toString() {
-        return String.format("[%s] %-6s %-15s %-26s %s", fecha, nivel, tipo, municipio, detalle);
+        return String.format("[%s] %-5s %-14s %-26s %s", fecha, nivel, tipo, municipio, detalle);
     }
 }
